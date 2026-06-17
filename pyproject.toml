@@ -1,0 +1,33 @@
+[project]
+name = "finlens-auditor"
+version = "0.1.0"
+description = "Local-first financial audit workbench for OCR, evidence quality review, source-of-truth comparison, and LLM-assisted document triage."
+readme = "README.md"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+  "fastapi>=0.115.0",
+  "uvicorn>=0.30.0",
+  "jinja2>=3.1.4",
+  "python-multipart>=0.0.9",
+  "pydantic-settings>=2.4.0",
+  "httpx>=0.27.0",
+  "pypdf>=4.3.0",
+  "pymupdf>=1.24.0",
+  "pillow>=10.4.0",
+  "pytesseract>=0.3.13",
+  "openpyxl>=3.1.5",
+  "pandas>=2.2.2",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.3.0",
+  "ruff>=0.6.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 100

@@ -1,0 +1,21 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.env
+.DS_Store
+
+# Runtime data. Keep local documents and generated reviews out of Git.
+data/
+uploads/
+exports/
+*.sqlite
+*.db
+
+# Large source corpora and model files.
+*.zip
+models/
+ollama/
+
